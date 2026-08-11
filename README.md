@@ -1,2 +1,9 @@
-# Expedition101
-Machine learning project analyzing the World Happiness Index using socioeconomic, healthcare, employment, and development indicators. Built regression models to predict happiness-related factors and explored how GDP, life expectancy, financial inclusion, and employment influence global happiness.
+🚀 Expedition 101
+
+A space for us to build, experiment, and grow together.
+
+We’ll be working on projects at the intersection of AI/ML, Data Science, and Cybersecurity — turning ideas into real, practical solutions.
+
+This group is for sharing ideas, research, progress, resources, updates, and decisions as we build Expedition 101 from the ground up.
+
+Think. Build. Experiment. Improve.
